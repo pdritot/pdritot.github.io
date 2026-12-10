@@ -3,16 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DriToDo</title>
-<style>
-body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1d1b24}
-h1{color:#5B3FD1}a{color:#5B3FD1}
-</style>
+<title>DriToDo · Lo que cabe de verdad en tu día · App de tareas para Android</title>
+<meta name="description" content="DriToDo es una app de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Gratis en acceso anticipado, sin cuentas y con tus datos en tu móvil.">
+<link rel="canonical" href="https://pdritot.github.io/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07070A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icono-180.png">
+
+<!-- Etiquetas para compartir el enlace (WhatsApp, Telegram, redes) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="DriToDo">
+<meta property="og:url" content="https://pdritot.github.io/">
+<meta property="og:title" content="DriToDo · Lo que cabe de verdad en tu día">
+<meta property="og:description" content="App de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Gratis en acceso anticipado.">
+<meta property="og:image" content="https://pdritot.github.io/compartir.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Icono de DriToDo y el lema «Lo que cabe de verdad en tu día»">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DriToDo",
+  "operatingSystem": "Android 8 o superior",
+  "applicationCategory": "ProductivityApplication",
+  "inLanguage": "es",
+  "description": "App de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy.",
+  "url": "https://pdritot.github.io/",
+  "image": "https://pdritot.github.io/icono-512.png",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Sora:wght@400;600;800&amp;family=JetBrains+Mono&amp;display=swap">
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<h1>DriToDo</h1>
-<p>DriToDo es una aplicación Android personal para organizar tareas: tareas puntuales y recurrentes, un orden del día que aprende de cómo las ordenas y resúmenes diarios, semanales, mensuales y anuales.</p>
-<p>Los datos se guardan en el móvil y, si lo activas, una copia de seguridad en la carpeta privada de la aplicación dentro de tu propio Google Drive.</p>
-<p><a href="privacidad.html">Política de privacidad</a></p>
+
+<header class="cabecera contenedor">
+  <a class="marca" href="./" aria-label="DriToDo, inicio">
+    <img src="icono.svg" width="36" height="36" alt="">
+    <span>DriToDo</span>
+  </a>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#como">Cómo funciona</a>
+    <a href="#instalar">Instalar</a>
+    <a href="privacidad.html">Privacidad</a>
+  </nav>
+</header>
+
+<main>
+  <section class="portada contenedor">
+    <div class="portada-texto">
+      <p class="etiqueta">App de tareas para Android · Acceso anticipado · Gratis</p>
+      <h1>Lo que <span class="acento">cabe</span> de verdad en tu día</h1>
+      <p class="entradilla">DriToDo aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Lo demás espera en su sitio.</p>
+      <div class="botones">
+        <!-- PENDIENTE: enlace a la última versión del APK, del tipo
+             https://github.com/pdritot/<repositorio-de-apk>/releases/latest -->
+        <a class="boton boton-principal pendiente" href="#">Descargar para Android</a>
+        <!-- PENDIENTE: enlace de Ko-fi -->
+        <a class="boton boton-secundario pendiente" href="#">Invítame a un café</a>
+      </div>
+      <!-- PENDIENTE: enlaces de itch.io y Uptodown -->
+      <p class="nota">Android 8 o superior · También en <a class="pendiente" href="#">itch.io</a> y <a class="pendiente" href="#">Uptodown</a></p>
+    </div>
+
+    <!-- Móvil dibujado con HTML: imita la pantalla «Para hoy» de la app -->
+    <div class="movil" aria-hidden="true">
+      <div class="pantalla">
+        <div class="pantalla-titulo">Para hoy</div>
+        <div class="pantalla-sub">Te quedan 5 h 10 min libres</div>
+        <div class="fila"><span>Informe de prácticas</span><span class="chip c1">1 h 30</span></div>
+        <div class="fila"><span>Gimnasio</span><span class="chip c3">1 h</span></div>
+        <div class="fila"><span>Estudiar tema 4</span><span class="chip c2">2 h</span></div>
+        <div class="linea-tiempo"><i></i>Hasta aquí te da tiempo<i></i></div>
+        <div class="fila fila-apagada"><span>Ordenar fotos</span><span class="minutos">45 min</span></div>
+        <div class="hueco"></div>
+        <div class="boton-mas">+</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como" class="contenedor seccion">
+    <h2>Cómo funciona</h2>
+    <div class="rejilla">
+      <article class="tarjeta">
+        <div class="numero c1">1</div>
+        <h3>Tu tiempo real</h3>
+        <p>Cuenta tus citas, tus bloques de trabajo y lo que sueles tardar. «Para hoy» solo tiene lo que cabe.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="numero c2">2</div>
+        <h3>Un orden que aprende</h3>
+        <p>Propone en qué orden hacer las cosas y aprende de cada cambio. Todo se calcula en tu móvil.</p>
+      </article>
+      <article class="tarjeta">
+        <div class="numero c3">3</div>
+        <h3>Objetivos a largo plazo</h3>
+        <p>Apunta las horas que le dedicas a lo importante y mira cómo vas cada semana.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Capturas: para cambiarlas, sustituye los archivos de capturas/ por otros con el mismo nombre
+       (PNG vertical, 1080 × 1920 o proporción 9:16) y ajusta el texto alternativo. -->
+  <section class="contenedor seccion" aria-labelledby="capturas-titulo">
+    <h2 id="capturas-titulo">Así se ve</h2>
+    <div class="capturas">
+      <figure>
+        <img src="capturas/captura-1.png" width="540" height="960" loading="lazy" alt="Pantalla «Para hoy» con la línea «Hasta aquí te da tiempo»">
+        <figcaption>«Para hoy» solo con lo que cabe</figcaption>
+      </figure>
+      <figure>
+        <img src="capturas/captura-2.png" width="540" height="960" loading="lazy" alt="«Colocar mi día» en la vista Día">
+        <figcaption>«Colocar mi día»: tu lista, convertida en horario</figcaption>
+      </figure>
+      <figure>
+        <img src="capturas/captura-3.png" width="540" height="960" loading="lazy" alt="Resumen semanal con lo previsto frente a lo real">
+        <figcaption>Resumen semanal: previsto frente a real</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="instalar" class="contenedor seccion dos-columnas">
+    <div class="tarjeta">
+      <h2>Instalar en 3 pasos</h2>
+      <ol class="pasos">
+        <li>Toca «Descargar para Android» y baja el archivo .apk.</li>
+        <li>Ábrelo. Si Android avisa, permite instalar apps de tu navegador.</li>
+        <li>Abre DriToDo. Las versiones nuevas te las avisa la propia app.</li>
+      </ol>
+    </div>
+    <div class="tarjeta tarjeta-c3">
+      <h2>Tus datos son tuyos</h2>
+      <p>Sin cuentas ni servidores de DriToDo. Todo vive en tu móvil y la única copia está en una carpeta privada de la app en tu Google Drive.</p>
+    </div>
+  </section>
+
+  <section class="contenedor seccion">
+    <div class="aviso aviso-c1">
+      <div>
+        <h2>Pruébala en Google Play antes que nadie</h2>
+        <p>Antes de llegar a Google Play hay una prueba cerrada de 14 días. Solo necesitas un móvil Android y una cuenta de Google. Quien complete los 14 días tendrá el Pro gratis para siempre.</p>
+      </div>
+      <!-- PENDIENTE: enlace al formulario de testers -->
+      <a class="boton boton-principal pendiente" href="#">Quiero probarla</a>
+    </div>
+  </section>
+
+  <section class="contenedor seccion seccion-ultima">
+    <div class="aviso tarjeta">
+      <div>
+        <h2 class="h2-pequeno">Gratis mientras dure el acceso anticipado</h2>
+        <p>Esta versión trae todo abierto. Cuando llegue a Google Play, el Pro será de pago, salvo para los testers. Si te sirve, un café ayuda a seguir.</p>
+      </div>
+      <!-- PENDIENTE: enlace de Ko-fi -->
+      <a class="boton boton-secundario pendiente" href="#">Invítame a un café</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pie contenedor">
+  <!-- PENDIENTE: correo de contacto de DriToDo -->
+  <span>Hecha por Pedro · [correo de contacto]</span>
+  <span><a href="privacidad.html">Privacidad</a> · <a class="pendiente" href="#">itch.io</a> · <a class="pendiente" href="#">Uptodown</a></span>
+</footer>
+
 </body>
 </html>

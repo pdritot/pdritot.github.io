@@ -1,0 +1,265 @@
+/*
+ * Estilos de la página de DriToDo.
+ *
+ * Dos temas, según lo que pida el navegador (prefers-color-scheme):
+ *   - Claro: el tema «Claro» de la app (Material 3, morado #5B3FD1, Roboto, botones en píldora).
+ *   - Oscuro: el tema «Neón» de la app (fondo casi negro, cian, lila y lima con brillo, Sora).
+ * Todo lo que cambia entre temas está en las variables de :root; el resto de la hoja no tiene colores.
+ */
+
+/* ---------- Tema claro («Claro» de la app) ---------- */
+:root {
+  --fondo: #F7F6FB;
+  --texto: #1D1B24;
+  --titulo: #1D1B24;
+  --texto-suave: #4A4659;
+  --tarjeta: #FFFFFF;
+  --tarjeta-borde: transparent;
+  --borde: #E3DFEE;
+
+  --primario: #5B3FD1;
+  --primario-hover: #3A22A0;
+  --sobre-primario: #FFFFFF;
+  --enlace: #5B3FD1;
+  --enlace-hover: #3A22A0;
+  --acento: inherit;
+  --acento-brillo: none;
+
+  /* Contenedores: c1 morado, c2 azul, c3 verde */
+  --c1: #E9E3FF;  --sobre-c1: #1C0E5E;  --borde-c1: transparent;
+  --c2: #D9E8FF;  --sobre-c2: #062A55;  --borde-c2: transparent;
+  --c3: #D5F2D7;  --sobre-c3: #0B3A10;  --borde-c3: transparent;
+
+  --boton-radio: 999px;
+  --boton-brillo: none;
+  --tarjeta-radio: 24px;
+  --fila-apagada: #EFECF6;
+  --marco-movil: #1D1B24;
+  --linea-tiempo: #5B3FD1;
+  --linea-brillo: none;
+
+  --letra: Roboto, system-ui, sans-serif;
+  --letra-titulos: Roboto, system-ui, sans-serif;
+  --letra-etiqueta: Roboto, system-ui, sans-serif;
+  --peso-titulo: 700;
+}
+
+/* ---------- Tema oscuro («Neón» de la app) ---------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #07070A;
+    --texto: #D6D6E0;
+    --titulo: #FFFFFF;
+    --texto-suave: #B8B8C8;
+    --tarjeta: #111118;
+    --tarjeta-borde: #1E1E28;
+    --borde: #1E1E28;
+
+    --primario: #00F0FF;
+    --primario-hover: #B6FF3B;
+    --sobre-primario: #00262B;
+    --enlace: #00F0FF;
+    --enlace-hover: #B6FF3B;
+    --acento: #B6FF3B;
+    --acento-brillo: 0 0 18px rgba(182, 255, 59, .55);
+
+    --c1: #12081E;  --sobre-c1: #E4C8FF;  --borde-c1: #C77DFF;
+    --c2: #041A1D;  --sobre-c2: #9AF8FF;  --borde-c2: #00F0FF;
+    --c3: #0E1A03;  --sobre-c3: #D8FF9E;  --borde-c3: #B6FF3B;
+
+    --boton-radio: 10px;
+    --boton-brillo: 0 0 22px rgba(0, 240, 255, .45);
+    --tarjeta-radio: 14px;
+    --fila-apagada: #0C0C12;
+    --marco-movil: #1E1E28;
+    --linea-tiempo: #B6FF3B;
+    --linea-brillo: 0 0 10px rgba(182, 255, 59, .7);
+
+    --letra: Sora, system-ui, sans-serif;
+    --letra-titulos: Sora, system-ui, sans-serif;
+    --letra-etiqueta: 'JetBrains Mono', ui-monospace, monospace;
+    --peso-titulo: 800;
+  }
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--letra);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: var(--enlace); }
+a:hover { color: var(--enlace-hover); }
+a:focus-visible { outline: 3px solid var(--primario); outline-offset: 3px; border-radius: 4px; }
+
+h1, h2, h3 { font-family: var(--letra-titulos); font-weight: var(--peso-titulo); color: var(--titulo); }
+p { margin: 0; }
+img { max-width: 100%; height: auto; }
+
+.contenedor { max-width: 1140px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+.seccion { padding-bottom: 80px; }
+.seccion-ultima { padding-bottom: 56px; }
+.seccion h2 { font-size: 34px; margin: 0 0 24px; line-height: 1.2; }
+
+/* ---------- Cabecera ---------- */
+.cabecera {
+  padding-top: 20px; padding-bottom: 20px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+}
+.marca { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--titulo); }
+.marca:hover { color: var(--titulo); }
+.marca span { font-family: var(--letra-titulos); font-size: 22px; font-weight: var(--peso-titulo); }
+.menu { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 16px; font-weight: 500; }
+
+/* ---------- Portada ---------- */
+.portada {
+  padding-top: 40px; padding-bottom: 80px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 56px;
+}
+.portada-texto { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.etiqueta {
+  align-self: flex-start;
+  background: var(--c1); color: var(--sobre-c1); border: 1px solid var(--borde-c1);
+  font-family: var(--letra-etiqueta); font-size: 14px; font-weight: 500;
+  padding: 6px 14px; border-radius: 999px;
+}
+h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
+.acento { color: var(--acento); text-shadow: var(--acento-brillo); }
+.entradilla { font-size: 20px; color: var(--texto-suave); }
+.nota { font-size: 15px; color: var(--texto-suave); }
+
+/* ---------- Botones ---------- */
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+.boton {
+  display: inline-block; text-decoration: none; font-weight: 500;
+  padding: 16px 28px; border-radius: var(--boton-radio); white-space: nowrap;
+  transition: background-color .15s, box-shadow .15s, color .15s;
+}
+.boton-principal { background: var(--primario); color: var(--sobre-primario); box-shadow: var(--boton-brillo); }
+.boton-principal:hover { background: var(--primario-hover); color: var(--sobre-primario); }
+.boton-secundario { background: var(--c2); color: var(--sobre-c2); border: 1px solid var(--borde-c2); }
+.boton-secundario:hover { color: var(--sobre-c2); filter: brightness(1.08); }
+.boton:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
+
+/* ---------- Móvil de la portada ---------- */
+.movil {
+  flex: 0 0 340px; height: 620px; max-width: 100%;
+  margin: 0 auto;
+  background: var(--marco-movil); border-radius: 44px; padding: 12px;
+}
+.pantalla {
+  height: 100%; background: var(--fondo); border-radius: 34px; padding: 26px 18px;
+  display: flex; flex-direction: column; gap: 10px; font-size: 15px;
+}
+.pantalla-titulo { font-family: var(--letra-titulos); font-size: 24px; font-weight: var(--peso-titulo); color: var(--titulo); }
+.pantalla-sub { font-size: 13px; color: var(--texto-suave); margin-bottom: 6px; }
+.fila {
+  background: var(--tarjeta); border: 1px solid var(--tarjeta-borde); border-radius: 16px;
+  padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px;
+}
+.fila-apagada { background: var(--fila-apagada); color: var(--texto-suave); }
+.chip { font-size: 12px; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.minutos { font-size: 12px; }
+.linea-tiempo {
+  display: flex; align-items: center; gap: 8px; margin: 4px 0;
+  color: var(--linea-tiempo); font-size: 12px; font-weight: 500; text-shadow: var(--linea-brillo);
+}
+.linea-tiempo i { flex: 1; height: 2px; background: var(--linea-tiempo); box-shadow: var(--linea-brillo); }
+.hueco { flex: 1; }
+.boton-mas {
+  align-self: flex-end; width: 56px; height: 56px; border-radius: 18px;
+  background: var(--c1); color: var(--sobre-c1); border: 1px solid var(--borde-c1);
+  display: flex; align-items: center; justify-content: center; font-size: 30px;
+}
+
+/* Colores de contenedor reutilizables */
+.c1 { background: var(--c1); color: var(--sobre-c1); border: 1px solid var(--borde-c1); }
+.c2 { background: var(--c2); color: var(--sobre-c2); border: 1px solid var(--borde-c2); }
+.c3 { background: var(--c3); color: var(--sobre-c3); border: 1px solid var(--borde-c3); }
+
+/* ---------- Tarjetas ---------- */
+.rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.tarjeta {
+  background: var(--tarjeta); border: 1px solid var(--tarjeta-borde);
+  border-radius: var(--tarjeta-radio); padding: 28px;
+}
+.tarjeta h3 { font-size: 20px; margin: 0 0 6px; }
+.tarjeta p, .pasos { color: var(--texto-suave); }
+.numero {
+  width: 44px; height: 44px; border-radius: 14px; margin-bottom: 14px;
+  display: flex; align-items: center; justify-content: center; font-weight: 700;
+}
+
+.dos-columnas { display: flex; flex-wrap: wrap; gap: 20px; }
+.dos-columnas > .tarjeta { flex: 1 1 440px; min-width: 0; }
+.dos-columnas h2 { font-size: 28px; }
+.pasos { margin: 0; padding-left: 22px; }
+.pasos li + li { margin-top: 10px; }
+.tarjeta-c3 { background: var(--c3); border-color: var(--borde-c3); }
+.tarjeta-c3 h2, .tarjeta-c3 p { color: var(--sobre-c3); }
+
+/* ---------- Capturas ---------- */
+.capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.capturas figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.capturas img {
+  display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover;
+  border-radius: var(--tarjeta-radio); border: 1px solid var(--borde);
+}
+.capturas figcaption { font-size: 15px; color: var(--texto-suave); text-align: center; }
+
+/* ---------- Avisos (testers y donación) ---------- */
+.aviso {
+  border-radius: 28px; padding: 36px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;
+}
+.aviso > div { flex: 1 1 520px; min-width: 0; }
+.aviso h2 { font-size: 28px; margin: 0; }
+.aviso p { margin-top: 8px; }
+.aviso.tarjeta { border-radius: var(--tarjeta-radio); padding: 28px; }
+.aviso .h2-pequeno { font-size: 24px; }
+.aviso-c1 { background: var(--c1); border: 1px solid var(--borde-c1); }
+.aviso-c1 h2, .aviso-c1 p { color: var(--sobre-c1); }
+
+/* ---------- Pie ---------- */
+.pie {
+  padding-top: 24px; padding-bottom: 24px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+  font-size: 15px; color: var(--texto-suave); border-top: 1px solid var(--borde);
+}
+
+/* ---------- Ajustes del tema Neón que no son solo colores ---------- */
+@media (prefers-color-scheme: dark) {
+  h1 { letter-spacing: -0.01em; }
+  .aviso-c1 { border-radius: 14px; }
+  .marca img { filter: drop-shadow(0 0 10px rgba(199, 125, 255, .45)); }
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .portada { padding-top: 16px; padding-bottom: 56px; gap: 40px; }
+  .seccion { padding-bottom: 56px; }
+  .seccion h2 { font-size: 28px; }
+  .entradilla { font-size: 18px; }
+  .boton { padding: 14px 22px; }
+  .movil { flex-basis: 300px; height: 560px; }
+  .aviso { padding: 24px; }
+  .dos-columnas > .tarjeta, .aviso > div { flex-basis: 100%; }
+  /* Las capturas pasan a una tira que se desliza de lado, para no ocupar tres pantallas */
+  .capturas {
+    display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
+    margin: 0 -24px; padding: 0 24px 8px;
+  }
+  .capturas figure { flex: 0 0 70%; scroll-snap-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boton { transition: none; }
+}

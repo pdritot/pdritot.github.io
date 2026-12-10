@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<!-- Fuente de las capturas de muestra (540 × 960). Uso: captura.html?n=1&t=Texto -->
+<style>
+html,body{margin:0;width:540px;height:960px;overflow:hidden}
+body{background:#EFECF6;font-family:'DejaVu Sans Mono',monospace;color:#4A4659;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:48px;box-sizing:border-box;border:3px dashed #B9B2CF}
+b{font-size:40px;color:#5B3FD1}span{font-size:24px;line-height:1.5}
+</style></head><body>
+<b id="n"></b><span id="t"></span>
+<script>const q=new URLSearchParams(location.search);n.textContent='Captura '+q.get('n');t.textContent=q.get('t')+' — falta la imagen de verdad';</script>
+</body></html>

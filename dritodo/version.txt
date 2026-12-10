@@ -1,0 +1,5 @@
+# Última versión publicada de DriToDo. La app lo mira como mucho una vez al día.
+# Línea 1: versión. Línea 2: enlace de descarga (solo https).
+# Al publicar una versión nueva, cambia la primera línea.
+0.9.0
+https://pdritot.github.io/
