@@ -1,5 +1,11 @@
 # Cambios de la web
 
+## 10/12/2026 — La portada enseña una captura real
+
+- Fuera el móvil dibujado con HTML de la portada (Pedro: parecía hecho por una IA). En su lugar va
+  `capturas/captura-1.png`, que será una captura de verdad de «Para hoy».
+- «Así se ve» pasa a enseñar las capturas 2, 3 y 4 (la 4, objetivos, es nueva).
+
 ## 10/12/2026 — Página de descarga de DriToDo
 
 - `index.html` pasa de ser una ficha mínima a la página de descarga, con el diseño y los textos de la

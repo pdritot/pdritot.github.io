@@ -14,7 +14,7 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 | `icono.svg` | Icono nuevo «C · Check que es reloj» (favicon y cabecera). |
 | `icono-180.png`, `icono-512.png` | El icono en PNG: icono de acceso directo en el móvil y datos estructurados. |
 | `compartir.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
-| `capturas/captura-1.png` … `captura-3.png` | **Capturas de muestra.** Hay que cambiarlas por las de verdad. |
+| `capturas/captura-1.png` … `captura-4.png` | **Capturas de muestra.** Hay que cambiarlas por las de verdad: la 1 («Para hoy») va en la portada; la 2 («Colocar mi día»), la 3 (resumen semanal) y la 4 (objetivos), en «Así se ve». |
 | `dritodo/version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
 | `herramientas/` | HTML de origen de las imágenes generadas y cómo regenerarlas (`herramientas/LEEME.md`). |
 
