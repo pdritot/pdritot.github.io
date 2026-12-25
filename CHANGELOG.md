@@ -1,6 +1,6 @@
 # Cambios de la web
 
-## Beta
+## 25/12/2026 — Beta 0.10.0
 
 - Botón para descargar la beta, pasos para instalarla y aviso de que puede fallar algo. La 1.0 se anuncia para el 12 de enero.
 
