@@ -3,24 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DriToDo — Política de privacidad</title>
-<style>
-body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1d1b24}
-h1,h2{color:#5B3FD1}
-</style>
+<title>Política de privacidad · Checkodile</title>
+<link rel="canonical" href="https://checkodile.com/privacidad.html">
+<link rel="alternate" hreflang="es" href="https://checkodile.com/privacidad.html">
+<link rel="alternate" hreflang="en" href="https://checkodile.com/privacy.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<h1>Política de privacidad de DriToDo</h1>
-<p>Última actualización: 22 de noviembre de 2026.</p>
-<h2>Qué datos usa</h2>
-<p>DriToDo guarda las tareas, sus subtareas, categorías, el historial de lo que haces y tus ajustes. Todo se guarda en tu móvil.</p>
-<h2>Google Drive</h2>
-<p>Si conectas tu cuenta de Google, DriToDo guarda una copia de seguridad de esos datos en la carpeta privada de la aplicación dentro de tu Google Drive (permiso <code>drive.appdata</code>). La aplicación no puede ver ni modificar ningún otro archivo de tu Drive, y esa carpeta no es visible para otras aplicaciones.</p>
+<header class="cabecera contenedor">
+  <a class="marca" href="./" aria-label="Checkodile, inicio"><img src="icono.svg" width="36" height="36" alt=""><span>Checkodile</span></a>
+  <nav class="menu"><a href="privacy.html" hreflang="en" lang="en">English</a></nav>
+</header>
+<main class="contenedor texto">
+<h1>Política de privacidad de Checkodile</h1>
+<p>Última actualización: 25 de diciembre de 2026.</p>
+<p>Checkodile es una app de tareas para Android hecha por Pedro. No tiene servidores propios, no pide crear una cuenta, no muestra publicidad y no recoge estadísticas de uso. Yo no recibo ni puedo ver tus datos, salvo lo que tú me escribas por correo.</p>
+
+<h2>Qué se guarda en tu móvil</h2>
+<p>Tus tareas, subtareas, eventos y objetivos, el historial de lo que haces y tus ajustes. Los cálculos, como cuánto sueles tardar, se hacen en el propio móvil.</p>
+
+<h2>Copias de seguridad en tu cuenta de Google</h2>
+<ul>
+<li><strong>Google Drive, si lo conectas.</strong> Checkodile guarda una copia de tus datos en la carpeta privada de la app dentro de tu Drive (permiso <code>drive.appdata</code>). No puede ver ni cambiar ningún otro archivo de tu Drive.</li>
+<li><strong>Copia de Android.</strong> Si tienes activada la copia de seguridad del móvil, Android puede incluir los datos de Checkodile en la copia de tu cuenta de Google. Se controla en los ajustes del móvil.</li>
+</ul>
+
+<h2>Calendario</h2>
+<p>Las dos funciones son opcionales y están apagadas hasta que las usas.</p>
+<ul>
+<li><strong>Calendario del móvil.</strong> Con tu permiso, Checkodile lee las citas de los calendarios que elijas para descontar ese tiempo de tu día y proponerte importarlas. También escribe en tus calendarios los eventos y tareas que decidas pasar, y los actualiza o borra cuando cambian. Si el calendario es de una cuenta de Google u otro servicio, ese servicio los sincroniza.</li>
+<li><strong>«Crear mis calendarios».</strong> Si lo pulsas, Checkodile crea en tu cuenta de Google los calendarios «Checkodile tareas» y «Checkodile eventos» (permiso <code>calendar.app.created</code>). Ese permiso solo alcanza a los calendarios que crea la app, no a los demás de tu cuenta.</li>
+</ul>
+
+<h2>Uso de los datos de Google</h2>
+<p>Los datos que Checkodile recibe de Google Drive y Google Calendar se usan solo para las funciones descritas aquí. No se venden, no se usan para publicidad ni para entrenar modelos de inteligencia artificial, y nadie los lee. El uso que hace Checkodile de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos de Usuario de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+<h2>Otras conexiones</h2>
+<ul>
+<li><strong>Aviso de versión nueva.</strong> Como mucho una vez al día, la app lee un archivo de la web para saber si hay una versión nueva. No envía ningún dato tuyo, pero el alojamiento de la web, GitHub Pages, recibe la dirección IP, como en cualquier visita.</li>
+<li><strong>«Enviar opinión».</strong> Abre tu app de correo con un mensaje que lleva la versión de Checkodile, el modelo del móvil y la versión de Android. Lo ves antes de enviarlo y solo sale si lo envías tú. Uso tu dirección solo para contestarte.</li>
+<li><strong>Esta web.</strong> No usa cookies ni herramientas de análisis. Está alojada en GitHub Pages, que registra las direcciones IP de las visitas por seguridad.</li>
+</ul>
+
 <h2>Con quién se comparten</h2>
-<p>Con nadie. DriToDo no tiene servidores propios, no envía datos a terceros, no muestra publicidad y no recoge estadísticas de uso.</p>
+<p>Con nadie. Tus datos solo salen del móvil hacia tus propias cuentas, como se explica arriba, o cuando tú los exportas o los compartes.</p>
+
 <h2>Cómo borrarlos</h2>
-<p>Desinstalar la aplicación borra los datos del móvil. La copia de Drive se puede borrar desde Google Drive, en Ajustes → Administrar aplicaciones → DriToDo → Eliminar datos ocultos de la aplicación.</p>
+<ul>
+<li><strong>En el móvil:</strong> desinstala Checkodile.</li>
+<li><strong>En Drive:</strong> en Google Drive, Ajustes → Administrar aplicaciones → Checkodile → Eliminar datos ocultos de la aplicación.</li>
+<li><strong>En el calendario:</strong> borra los calendarios «Checkodile tareas» y «Checkodile eventos» desde Google Calendar. Los eventos que hayas pasado a otro calendario se borran allí.</li>
+<li><strong>Permisos de Google:</strong> se retiran en <a href="https://myaccount.google.com/connections">tu cuenta de Google</a>.</li>
+<li><strong>Correos que me hayas enviado:</strong> pídemelo y los borro.</li>
+</ul>
+
 <h2>Contacto</h2>
-<p>Para cualquier duda: pedro.msg4@gmail.com.</p>
+<p>Para cualquier duda, o para ejercer tus derechos sobre tus datos: <a href="mailto:info@checkodile.com">info@checkodile.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos.</p>
+</main>
 </body>
 </html>

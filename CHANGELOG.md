@@ -1,5 +1,12 @@
 # Cambios de la web
 
+## 25/12/2026 — Checkodile en checkodile.com
+
+- Nombre, icono, dirección e imagen para compartir nuevos.
+- Privacidad reescrita: calendario del móvil y Google Calendar, copia de Android, aviso de versión, «Enviar opinión» y uso limitado de los datos de Google. Contacto en info@checkodile.com. Nueva versión en inglés (`privacy.html`).
+- La portada pasa a «Muy pronto para Android». Fuera los botones sin destino, las capturas de muestra y los pasos de instalación hasta que haya descarga.
+- Las letras se sirven desde la propia web y no desde Google.
+
 ## 10/12/2026 — La portada enseña una captura real
 
 - Fuera el móvil dibujado con HTML de la portada (Pedro: parecía hecho por una IA). En su lugar va

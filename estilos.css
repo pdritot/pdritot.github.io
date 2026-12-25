@@ -1,11 +1,16 @@
 /*
- * Estilos de la página de DriToDo.
+ * Estilos de la web de Checkodile.
  *
  * Dos temas, según lo que pida el navegador (prefers-color-scheme):
  *   - Claro: el tema «Claro» de la app (Material 3, morado #5B3FD1, Roboto, botones en píldora).
  *   - Oscuro: el tema «Neón» de la app (fondo casi negro, cian, lila y lima con brillo, Sora).
  * Todo lo que cambia entre temas está en las variables de :root; el resto de la hoja no tiene colores.
  */
+
+/* Letras propias: la web no pide nada a otros servidores. */
+@font-face { font-family: Roboto; src: url(fuentes/roboto.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Sora; src: url(fuentes/sora.woff2) format('woff2'); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url(fuentes/jetbrains-mono.woff2) format('woff2'); font-display: swap; }
 
 /* ---------- Tema claro («Claro» de la app) ---------- */
 :root {
@@ -128,7 +133,6 @@ h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
 .nota { font-size: 15px; color: var(--texto-suave); }
 
 /* ---------- Botones ---------- */
-.botones { display: flex; flex-wrap: wrap; gap: 12px; }
 .boton {
   display: inline-block; text-decoration: none; font-weight: 500;
   padding: 16px 28px; border-radius: var(--boton-radio); white-space: nowrap;
@@ -136,16 +140,11 @@ h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
 }
 .boton-principal { background: var(--primario); color: var(--sobre-primario); box-shadow: var(--boton-brillo); }
 .boton-principal:hover { background: var(--primario-hover); color: var(--sobre-primario); }
-.boton-secundario { background: var(--c2); color: var(--sobre-c2); border: 1px solid var(--borde-c2); }
-.boton-secundario:hover { color: var(--sobre-c2); filter: brightness(1.08); }
 .boton:focus-visible { outline: 3px solid var(--texto); outline-offset: 3px; }
 
-/* ---------- Captura de la portada ---------- */
-.captura-portada {
-  flex: 0 0 320px; width: 320px; max-width: 100%; margin: 0 auto;
-  aspect-ratio: 9 / 16; object-fit: cover;
-  border-radius: 28px; border: 1px solid var(--borde);
-}
+/* ---------- Portada: mascota y aviso de salida ---------- */
+.mascota { flex: 0 0 auto; width: 380px; max-width: 100%; margin: 0 auto; }
+.proximamente { font-size: 22px; font-weight: var(--peso-titulo); color: var(--titulo); }
 
 /* Colores de contenedor reutilizables */
 .c1 { background: var(--c1); color: var(--sobre-c1); border: 1px solid var(--borde-c1); }
@@ -159,28 +158,14 @@ h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
   border-radius: var(--tarjeta-radio); padding: 28px;
 }
 .tarjeta h3 { font-size: 20px; margin: 0 0 6px; }
-.tarjeta p, .pasos { color: var(--texto-suave); }
+.tarjeta p { color: var(--texto-suave); }
 .numero {
   width: 44px; height: 44px; border-radius: 14px; margin-bottom: 14px;
   display: flex; align-items: center; justify-content: center; font-weight: 700;
 }
 
-.dos-columnas { display: flex; flex-wrap: wrap; gap: 20px; }
-.dos-columnas > .tarjeta { flex: 1 1 440px; min-width: 0; }
-.dos-columnas h2 { font-size: 28px; }
-.pasos { margin: 0; padding-left: 22px; }
-.pasos li + li { margin-top: 10px; }
 .tarjeta-c3 { background: var(--c3); border-color: var(--borde-c3); }
 .tarjeta-c3 h2, .tarjeta-c3 p { color: var(--sobre-c3); }
-
-/* ---------- Capturas ---------- */
-.capturas { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
-.capturas figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
-.capturas img {
-  display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover;
-  border-radius: var(--tarjeta-radio); border: 1px solid var(--borde);
-}
-.capturas figcaption { font-size: 15px; color: var(--texto-suave); text-align: center; }
 
 /* ---------- Avisos (testers y donación) ---------- */
 .aviso {
@@ -190,8 +175,6 @@ h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
 .aviso > div { flex: 1 1 520px; min-width: 0; }
 .aviso h2 { font-size: 28px; margin: 0; }
 .aviso p { margin-top: 8px; }
-.aviso.tarjeta { border-radius: var(--tarjeta-radio); padding: 28px; }
-.aviso .h2-pequeno { font-size: 24px; }
 .aviso-c1 { background: var(--c1); border: 1px solid var(--borde-c1); }
 .aviso-c1 h2, .aviso-c1 p { color: var(--sobre-c1); }
 
@@ -209,6 +192,15 @@ h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
   .marca img { filter: drop-shadow(0 0 10px rgba(199, 125, 255, .45)); }
 }
 
+/* ---------- Texto largo (privacidad) ---------- */
+.texto { max-width: 720px; padding-top: 24px; padding-bottom: 64px; }
+.texto h1 { font-size: clamp(32px, 6vw, 44px); }
+.texto h2 { font-size: 23px; margin: 36px 0 8px; }
+.texto p { margin-top: 12px; }
+.texto ul { margin: 12px 0 0; padding-left: 22px; }
+.texto li + li { margin-top: 8px; }
+.tarjeta-c3 a { color: inherit; }
+
 /* ---------- Móvil ---------- */
 @media (max-width: 600px) {
   body { font-size: 16px; }
@@ -217,16 +209,9 @@ h1 { margin: 0; font-size: clamp(40px, 7vw, 60px); line-height: 1.08; }
   .seccion h2 { font-size: 28px; }
   .entradilla { font-size: 18px; }
   .boton { padding: 14px 22px; }
-  .captura-portada { flex-basis: 280px; width: 280px; }
+  .mascota { width: 260px; }
   .aviso { padding: 24px; }
-  .dos-columnas > .tarjeta, .aviso > div { flex-basis: 100%; }
-  /* Las capturas pasan a una tira que se desliza de lado, para no ocupar tres pantallas */
-  .capturas {
-    display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px;
-    margin: 0 -24px; padding: 0 24px 8px;
   }
-  .capturas figure { flex: 0 0 70%; scroll-snap-align: center; }
-}
 
 @media (prefers-reduced-motion: reduce) {
   .boton { transition: none; }

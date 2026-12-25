@@ -1,6 +1,6 @@
 # pdritot.github.io
 
-Web de **DriToDo** publicada con GitHub Pages: la página de descarga (`index.html`) y la política de
+Web de **Checkodile** (checkodile.com) publicada con GitHub Pages: la página de inicio (`index.html`) y la política de
 privacidad (`privacidad.html`), que Google pide para la pantalla de consentimiento de la app. El código de
 la app está en el repositorio privado `pdritot/DriToDo`.
 
@@ -8,13 +8,13 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 
 | Archivo | Para qué |
 |---|---|
-| `index.html` | Página de descarga. Estática y sin JavaScript. Textos de la maqueta «WebClaro» de Ventas. |
+| `index.html` | Página de inicio, de momento sin descarga. Estática y sin JavaScript. |
 | `estilos.css` | Estilos con los dos temas (ver abajo). |
-| `privacidad.html` | Política de privacidad (la enlaza Google Cloud). No se ha tocado. |
-| `icono.svg` | Icono nuevo «C · Check que es reloj» (favicon y cabecera). |
+| `privacidad.html`, `privacy.html` | Política de privacidad en español e inglés (Google Cloud y Google Play). Si cambia una, cambia la otra. |
+| `fuentes/` | Letras de la web (Roboto, Sora y JetBrains Mono, licencias libres), para no pedirlas a Google. |
+| `icono.svg` | El cocodrilo de Checkodile (favicon, cabecera y portada). |
 | `icono-180.png`, `icono-512.png` | El icono en PNG: icono de acceso directo en el móvil y datos estructurados. |
 | `compartir.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
-| `capturas/captura-1.png` … `captura-4.png` | **Capturas de muestra.** Hay que cambiarlas por las de verdad: la 1 («Para hoy») va en la portada; la 2 («Colocar mi día»), la 3 (resumen semanal) y la 4 (objetivos), en «Así se ve». |
 | `dritodo/version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
 | `herramientas/` | HTML de origen de las imágenes generadas y cómo regenerarlas (`herramientas/LEEME.md`). |
 
@@ -34,19 +34,14 @@ variable. El HTML no lleva colores.
 Para ver el otro tema sin cambiar el del móvil: en Chrome de escritorio, DevTools › menú ⋮ › More tools ›
 Rendering › «Emulate CSS media feature prefers-color-scheme».
 
-## Pendiente (enlaces marcados en el HTML)
+## Al publicar la app
 
-Cada enlace que falta lleva `href="#"`, la clase `pendiente` y un comentario `<!-- PENDIENTE: … -->`
-encima. Para encontrarlos: buscar `PENDIENTE` en `index.html`.
+La portada dice «Muy pronto para Android». El día de la salida:
 
-1. **Descargar para Android**: el enlace fijo a la última versión del repositorio público de APK,
-   `https://github.com/pdritot/<repositorio>/releases/latest`. El repositorio aún no existe.
-2. **Invítame a un café** (dos botones): la página de Ko-fi.
-3. **itch.io** y **Uptodown** (portada y pie).
-4. **Quiero probarla**: el formulario de testers de Google Play.
-5. **[correo de contacto]** en el pie: el correo de DriToDo.
-6. **Capturas**: sustituir `capturas/captura-N.png` por las de verdad con el mismo nombre (vertical, 9:16,
-   por ejemplo 1080 × 1920) y, si cambia lo que enseñan, el `alt` y el pie de cada una en `index.html`.
+1. Cambiar «Muy pronto» por el botón de descarga, con el enlace a la última versión del APK, y añadir los pasos para instalarlo.
+2. Añadir los enlaces de Ko-fi, itch.io y Uptodown.
+3. Añadir las capturas de verdad.
+4. Poner la versión y el enlace en `dritodo/version.txt`.
 
 ## Aviso de versión nueva
 

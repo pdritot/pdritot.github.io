@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DriToDo · Lo que cabe de verdad en tu día · App de tareas para Android</title>
-<meta name="description" content="DriToDo es una app de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Gratis en acceso anticipado, sin cuentas y con tus datos en tu móvil.">
-<link rel="canonical" href="https://pdritot.github.io/">
+<title>Checkodile · Lo que cabe de verdad en tu día · App de tareas para Android</title>
+<meta name="description" content="Checkodile es una app de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Sin cuentas y con tus datos en tu móvil.">
+<link rel="canonical" href="https://checkodile.com/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#07070A" media="(prefers-color-scheme: dark)">
@@ -15,46 +15,44 @@
 <!-- Etiquetas para compartir el enlace (WhatsApp, Telegram, redes) -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="DriToDo">
-<meta property="og:url" content="https://pdritot.github.io/">
-<meta property="og:title" content="DriToDo · Lo que cabe de verdad en tu día">
-<meta property="og:description" content="App de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Gratis en acceso anticipado.">
-<meta property="og:image" content="https://pdritot.github.io/compartir.png">
+<meta property="og:site_name" content="Checkodile">
+<meta property="og:url" content="https://checkodile.com/">
+<meta property="og:title" content="Checkodile · Lo que cabe de verdad en tu día">
+<meta property="og:description" content="App de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy.">
+<meta property="og:image" content="https://checkodile.com/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Icono de DriToDo y el lema «Lo que cabe de verdad en tu día»">
+<meta property="og:image:alt" content="Icono de Checkodile y el lema «Lo que cabe de verdad en tu día»">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "DriToDo",
+  "name": "Checkodile",
   "operatingSystem": "Android 8 o superior",
   "applicationCategory": "ProductivityApplication",
-  "inLanguage": "es",
+  "inLanguage": ["es", "en", "de", "fr", "it", "pt"],
   "description": "App de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy.",
-  "url": "https://pdritot.github.io/",
-  "image": "https://pdritot.github.io/icono-512.png",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+  "url": "https://checkodile.com/",
+  "image": "https://checkodile.com/icono-512.png"
 }
 </script>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Sora:wght@400;600;800&amp;family=JetBrains+Mono&amp;display=swap">
+<link rel="preload" href="fuentes/roboto.woff2" as="font" type="font/woff2" crossorigin media="(prefers-color-scheme: light)">
+<link rel="preload" href="fuentes/sora.woff2" as="font" type="font/woff2" crossorigin media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
 <header class="cabecera contenedor">
-  <a class="marca" href="./" aria-label="DriToDo, inicio">
+  <a class="marca" href="./" aria-label="Checkodile, inicio">
     <img src="icono.svg" width="36" height="36" alt="">
-    <span>DriToDo</span>
+    <span>Checkodile</span>
   </a>
   <nav class="menu" aria-label="Secciones">
     <a href="#como">Cómo funciona</a>
-    <a href="#instalar">Instalar</a>
+    <a href="#probar">Probarla antes</a>
     <a href="privacidad.html">Privacidad</a>
   </nav>
 </header>
@@ -62,22 +60,14 @@
 <main>
   <section class="portada contenedor">
     <div class="portada-texto">
-      <p class="etiqueta">App de tareas para Android · Acceso anticipado · Gratis</p>
+      <p class="etiqueta">App de tareas para Android</p>
       <h1>Lo que <span class="acento">cabe</span> de verdad en tu día</h1>
-      <p class="entradilla">DriToDo aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Lo demás espera en su sitio.</p>
-      <div class="botones">
-        <!-- PENDIENTE: enlace a la última versión del APK, del tipo
-             https://github.com/pdritot/<repositorio-de-apk>/releases/latest -->
-        <a class="boton boton-principal pendiente" href="#">Descargar para Android</a>
-        <!-- PENDIENTE: enlace de Ko-fi -->
-        <a class="boton boton-secundario pendiente" href="#">Invítame a un café</a>
-      </div>
-      <!-- PENDIENTE: enlaces de itch.io y Uptodown -->
-      <p class="nota">Android 8 o superior · También en <a class="pendiente" href="#">itch.io</a> y <a class="pendiente" href="#">Uptodown</a></p>
+      <p class="entradilla">Checkodile aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Lo demás espera en su sitio.</p>
+      <p class="proximamente">Muy pronto para Android</p>
+      <p class="nota">Android 8 o superior · En español, inglés, francés, alemán, italiano y portugués</p>
     </div>
 
-    <!-- Captura principal: «Para hoy». Se cambia sustituyendo capturas/captura-1.png -->
-    <img class="captura-portada" src="capturas/captura-1.png" width="540" height="960" alt="Pantalla «Para hoy» de DriToDo con la línea «Hasta aquí te da tiempo»">
+    <img class="mascota" src="icono.svg" width="380" height="380" alt="El cocodrilo de Checkodile, enroscado como la esfera de un reloj">
   </section>
 
   <section id="como" class="contenedor seccion">
@@ -101,68 +91,28 @@
     </div>
   </section>
 
-  <!-- Capturas: para cambiarlas, sustituye los archivos de capturas/ por otros con el mismo nombre
-       (PNG vertical, 1080 × 1920 o proporción 9:16) y ajusta el texto alternativo. -->
-  <section class="contenedor seccion" aria-labelledby="capturas-titulo">
-    <h2 id="capturas-titulo">Así se ve</h2>
-    <div class="capturas">
-      <figure>
-        <img src="capturas/captura-2.png" width="540" height="960" loading="lazy" alt="«Colocar mi día» en la vista Día">
-        <figcaption>«Colocar mi día»: tu lista, convertida en horario</figcaption>
-      </figure>
-      <figure>
-        <img src="capturas/captura-3.png" width="540" height="960" loading="lazy" alt="Resumen semanal con lo previsto frente a lo real">
-        <figcaption>Resumen semanal: previsto frente a real</figcaption>
-      </figure>
-      <figure>
-        <img src="capturas/captura-4.png" width="540" height="960" loading="lazy" alt="Objetivos con las horas de la semana">
-        <figcaption>Objetivos: cómo vas cada semana</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section id="instalar" class="contenedor seccion dos-columnas">
-    <div class="tarjeta">
-      <h2>Instalar en 3 pasos</h2>
-      <ol class="pasos">
-        <li>Toca «Descargar para Android» y baja el archivo .apk.</li>
-        <li>Ábrelo. Si Android avisa, permite instalar apps de tu navegador.</li>
-        <li>Abre DriToDo. Las versiones nuevas te las avisa la propia app.</li>
-      </ol>
-    </div>
+  <section class="contenedor seccion">
     <div class="tarjeta tarjeta-c3">
       <h2>Tus datos son tuyos</h2>
-      <p>Sin cuentas ni servidores de DriToDo. Todo vive en tu móvil y la única copia está en una carpeta privada de la app en tu Google Drive.</p>
+      <p>Sin cuentas ni servidores de Checkodile. Las tareas viven en tu móvil y las copias de seguridad van a tu propia cuenta de Google. <a href="privacidad.html">Cómo se tratan tus datos</a>.</p>
     </div>
   </section>
 
-  <section class="contenedor seccion">
+  <section id="probar" class="contenedor seccion seccion-ultima">
     <div class="aviso aviso-c1">
       <div>
         <h2>Pruébala en Google Play antes que nadie</h2>
         <p>Antes de llegar a Google Play hay una prueba cerrada de 14 días. Solo necesitas un móvil Android y una cuenta de Google. Quien complete los 14 días tendrá el Pro gratis para siempre.</p>
+        <p>Escribe a <strong>info@checkodile.com</strong> y te aviso cuando empiece.</p>
       </div>
-      <!-- PENDIENTE: enlace al formulario de testers -->
-      <a class="boton boton-principal pendiente" href="#">Quiero probarla</a>
-    </div>
-  </section>
-
-  <section class="contenedor seccion seccion-ultima">
-    <div class="aviso tarjeta">
-      <div>
-        <h2 class="h2-pequeno">Gratis mientras dure el acceso anticipado</h2>
-        <p>Esta versión trae todo abierto. Cuando llegue a Google Play, el Pro será de pago, salvo para los testers. Si te sirve, un café ayuda a seguir.</p>
-      </div>
-      <!-- PENDIENTE: enlace de Ko-fi -->
-      <a class="boton boton-secundario pendiente" href="#">Invítame a un café</a>
+      <a class="boton boton-principal" href="mailto:info@checkodile.com?subject=Quiero%20probar%20Checkodile">Quiero probarla</a>
     </div>
   </section>
 </main>
 
 <footer class="pie contenedor">
-  <!-- PENDIENTE: correo de contacto de DriToDo -->
-  <span>Hecha por Pedro · [correo de contacto]</span>
-  <span><a href="privacidad.html">Privacidad</a> · <a class="pendiente" href="#">itch.io</a> · <a class="pendiente" href="#">Uptodown</a></span>
+  <span>Hecha por Pedro · <a href="mailto:info@checkodile.com">info@checkodile.com</a></span>
+  <span><a href="privacidad.html">Privacidad</a> · <a href="privacy.html" hreflang="en">Privacy (English)</a></span>
 </footer>
 
 </body>
