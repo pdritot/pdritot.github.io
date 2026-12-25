@@ -8,7 +8,7 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 
 | Archivo | Para qué |
 |---|---|
-| `index.html` | Página de inicio, con la descarga y la donación. |
+| `index.html` | Página de inicio, de momento sin descarga. |
 | `estilos.css` | Estilos, con tema claro y oscuro (ver abajo). |
 | `cocodrilo.js` | La lista de ejemplo de la portada: cada tarea marcada es un bocado. |
 | `privacidad.html`, `privacy.html` | Política de privacidad en español e inglés (Google Cloud y Google Play). Si cambia una, cambia la otra. |
@@ -32,14 +32,13 @@ icono y los que cambian están en las variables de `:root`, al principio de `est
 Para ver el otro tema sin cambiar el del móvil: en Chrome de escritorio, DevTools › menú ⋮ › More tools ›
 Rendering › «Emulate CSS media feature prefers-color-scheme».
 
-## Al publicar la app
+## Botones de descarga y propina
 
-Esta portada no se publica hasta que existan sus dos enlaces:
+La portada dice «Muy pronto» hasta que funcionen. Están hechos: se recuperan deshaciendo el commit «Portada sin descarga ni
+propina de momento». Enlaces previstos:
 
-1. **Descarga**: `https://github.com/checkodile/descargas/releases/latest/download/checkodile.apk`. En cada versión, el archivo se llama siempre `checkodile.apk`.
-2. **Donación**: `https://ko-fi.com/checkodile`.
-
-Después: enlaces de itch.io y Uptodown, capturas de verdad y la versión en `version.txt`.
+- **Descarga**: `https://github.com/checkodile/descargas/releases/latest/download/checkodile.apk`. En cada versión, el archivo se llama siempre `checkodile.apk`.
+- **Propina**: `https://ko-fi.com/checkodile`.
 
 ## Aviso de versión nueva
 
