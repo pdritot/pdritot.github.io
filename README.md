@@ -8,7 +8,7 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 
 | Archivo | Para qué |
 |---|---|
-| `index.html` | Página de inicio, de momento sin descarga. |
+| `index.html` | Página de inicio, con la descarga y la donación. |
 | `estilos.css` | Estilos, con tema claro y oscuro (ver abajo). |
 | `cocodrilo.js` | La lista de ejemplo de la portada: cada tarea marcada es un bocado. |
 | `privacidad.html`, `privacy.html` | Política de privacidad en español e inglés (Google Cloud y Google Play). Si cambia una, cambia la otra. |
@@ -16,7 +16,7 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 | `icono.svg` | El cocodrilo de Checkodile (favicon, cabecera y portada). |
 | `icono-180.png`, `icono-512.png` | El icono en PNG: icono de acceso directo en el móvil y datos estructurados. |
 | `compartir.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
-| `dritodo/version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
+| `version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
 | `herramientas/` | HTML de origen de las imágenes generadas y cómo regenerarlas (`herramientas/LEEME.md`). |
 
 ## Concepto
@@ -34,16 +34,16 @@ Rendering › «Emulate CSS media feature prefers-color-scheme».
 
 ## Al publicar la app
 
-La portada dice «Muy pronto para Android». El día de la salida:
+Esta portada no se publica hasta que existan sus dos enlaces:
 
-1. Cambiar «Muy pronto» por el botón de descarga, con el enlace a la última versión del APK, y añadir los pasos para instalarlo.
-2. Añadir los enlaces de Ko-fi, itch.io y Uptodown.
-3. Añadir las capturas de verdad.
-4. Poner la versión y el enlace en `dritodo/version.txt`.
+1. **Descarga**: `https://github.com/checkodile/descargas/releases/latest/download/checkodile.apk`. En cada versión, el archivo se llama siempre `checkodile.apk`.
+2. **Donación**: `https://ko-fi.com/checkodile`.
+
+Después: enlaces de itch.io y Uptodown, capturas de verdad y la versión en `version.txt`.
 
 ## Aviso de versión nueva
 
-`dritodo/version.txt` tiene la versión publicada en la primera línea y el enlace de descarga en la segunda
+`version.txt` tiene la versión publicada en la primera línea y el enlace de descarga en la segunda
 (solo https; las líneas vacías y las que empiezan por `#` no cuentan). La app lo lee como mucho una vez al
 día (`UpdateChecker.kt`, decisión 0033 del repositorio de la app) y, si la publicada es más nueva que la
 instalada, enseña una tarjeta con «Descargar». **Al publicar cada versión, cambia la primera línea.**
