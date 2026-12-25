@@ -89,7 +89,9 @@ p { margin: 0; }
 .portada-texto { grid-area: texto; }
 h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
 .entradilla { margin-top: 20px; font-size: 20px; max-width: 34em; }
-.nota { margin-top: 14px; font-size: 15px; }
+.disponible { margin-top: 24px; font-family: var(--letra-titulos); font-size: 22px; font-weight: 700; color: var(--verde); }
+.disponible + .botones { margin-top: 14px; }
+.nota { margin-top: 14px; max-width: 34em; font-size: 15px; }
 
 /* El cocodrilo del icono, con la cabeza suelta para que abra y cierre la boca */
 .cocodrilo { grid-area: cocodrilo; width: 100%; max-width: 540px; justify-self: center; overflow: visible; }
