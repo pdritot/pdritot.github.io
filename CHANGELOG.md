@@ -2,6 +2,7 @@
 
 ## 25/12/2026 — Beta 0.10.0
 
+- Buscadores: título y descripción que dicen qué es la app, `sitemap.xml`, `robots.txt`, datos estructurados del sitio y sección «Preguntas rápidas».
 - Botón para descargar la beta, pasos para instalarla y aviso de que puede fallar algo. La 1.0 se anuncia para el 12 de enero.
 
 ## 25/12/2026 — El cocodrilo que come checks

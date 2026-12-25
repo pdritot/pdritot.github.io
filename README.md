@@ -16,6 +16,7 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 | `icono.svg` | El cocodrilo de Checkodile (favicon, cabecera y portada). |
 | `icono-180.png`, `icono-512.png` | El icono en PNG: icono de acceso directo en el móvil y datos estructurados. |
 | `compartir.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
+| `robots.txt`, `sitemap.xml` | Para los buscadores. El mapa solo lleva la portada: las páginas de privacidad van con `noindex`. |
 | `version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
 | `herramientas/` | HTML de origen de las imágenes generadas y cómo regenerarlas (`herramientas/LEEME.md`). |
 
