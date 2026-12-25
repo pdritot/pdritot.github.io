@@ -1,15 +1,27 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<!-- Fuente de compartir.png (1200 × 630). Ver herramientas/LEEME.md para regenerarla. -->
+<!-- Fuente de compartir.png (1200 × 630). El dibujo es el de index.html. Ver herramientas/LEEME.md para regenerarla. -->
+<link rel="stylesheet" href="../estilos.css">
 <style>
-@font-face{font-family:Roboto;src:url(../fuentes/roboto.woff2);font-weight:400 700}
 html,body{margin:0;width:1200px;height:630px;overflow:hidden}
-body{background:#F7F6FB;font-family:Roboto,'DejaVu Sans',sans-serif;color:#1D1B24;display:flex;align-items:center;gap:64px;padding:0 90px;box-sizing:border-box}
-img{width:260px;height:260px;flex:0 0 260px}
-.t{font-size:44px;font-weight:700;color:#5B3FD1;margin-bottom:14px}
-h1{margin:0;font-size:68px;line-height:1.06}
-p{margin:22px 0 0;font-size:30px;color:#4A4659}
+body{background:#5B3FD1;color:#FFF;display:grid;grid-template-columns:600px 1fr;align-items:center;gap:40px;padding:0 64px}
+h1{color:#FFF;font-size:60px}
+.marca,.marca:hover{color:#8BD48F;margin-bottom:22px}.marca span{font-size:34px}
+.cocodrilo{grid-area:auto}
 </style></head><body>
-<img src="../icono.svg" alt="">
-<div><div class="t">Checkodile</div><h1>Lo que cabe de verdad en tu día</h1><p>App de tareas para Android</p></div>
+<div><div class="marca"><span>Checkodile</span></div><h1>Hay un cocodrilo que se come tu tiempo. Dale checks.</h1></div>
+<svg class="cocodrilo" viewBox="13 8 82 87" role="img" aria-label="Un cocodrilo enroscado como un reloj, listo para comerse tus checks">
+        <path d="M83.5,55.5L89.4,59.1L83.0,61.6ZM81.5,66.6L85.6,72.1L78.7,72.1ZM75.6,76.1L77.3,82.8L70.9,80.2ZM66.5,82.7L65.6,89.6L60.6,84.7ZM55.5,85.5L52.1,91.5L49.4,85.1ZM44.4,83.9L39.0,88.2L38.8,81.3ZM34.6,78.3L28.0,80.2L30.4,73.8ZM27.7,69.4L20.9,68.7L25.5,63.6ZM24.6,58.6L18.5,55.4L24.7,52.4ZM25.8,47.4L21.3,42.1L28.2,41.7ZM31.1,37.4L28.9,30.9L35.4,33.1Z" fill="#5FB56A" stroke="#5FB56A" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M34,41 Q56,44 73,37 Q78,38.5 76,41 Q74.500,42.5 57,44.8 Q45,46.500 34,45Z" fill="#5FB56A"/>
+        <path d="M74.5,40.0A26,26 0 1 1 39.1,34.7" fill="none" stroke="#8BD48F" stroke-width="9" stroke-linecap="round"/>
+        <path d="M73,56h-3.5M54,75v-3.5M35,56h3.5" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2.6" stroke-linecap="round"/>
+        <path class="visto" d="M44.4,58.8L51.6,66L65.2,48.4" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="cabeza">
+          <path d="M34,41 Q31,27 41,24 Q44,17 51,20 Q54,22 54,25 L78,24 Q84,25 84,30 Q84,34 79,35 L55,38 Q46,40 42,42Z" fill="#8BD48F"/>
+          <path d="M58,37l2.6,5.4l3,-6zM67,36.2l2.6,5.4l3,-6z" fill="#FFFFFF"/>
+          <g class="ojo"><circle cx="47" cy="25.5" r="3.7" fill="#FFFFFF"/><circle cx="47.7" cy="25.5" r="1.7" fill="#2C1B7A"/></g>
+          <path class="ojo-feliz" d="M43.6,26.6q3.4,-4.6 6.8,0" fill="none" stroke="#2C1B7A" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="79" cy="28.5" r="1.3" fill="#2C1B7A"/>
+        </g>
+      </svg>
 </body></html>

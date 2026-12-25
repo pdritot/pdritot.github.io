@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Checkodile · Lo que cabe de verdad en tu día · App de tareas para Android</title>
-<meta name="description" content="Checkodile es una app de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Sin cuentas y con tus datos en tu móvil.">
+<title>Checkodile · Dale checks al cocodrilo que se come tu tiempo · App de tareas para Android</title>
+<meta name="description" content="Hay un cocodrilo que se come tu tiempo. Checkodile te dice qué te da tiempo a hacer hoy y convierte cada tarea cumplida en un bocado. App de tareas para Android, sin cuentas y con tus datos en tu móvil.">
 <link rel="canonical" href="https://checkodile.com/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#07070A" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#5B3FD1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B0F4A" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icono-180.png">
 
@@ -17,12 +17,12 @@
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Checkodile">
 <meta property="og:url" content="https://checkodile.com/">
-<meta property="og:title" content="Checkodile · Lo que cabe de verdad en tu día">
-<meta property="og:description" content="App de tareas para Android que aprende cuánto tardas y te dice qué te da tiempo a hacer hoy.">
+<meta property="og:title" content="Checkodile · Dale checks al cocodrilo que se come tu tiempo">
+<meta property="og:description" content="Checkodile te dice qué te da tiempo a hacer hoy. Cada cosa que cumples es un check, y cada check, un bocado.">
 <meta property="og:image" content="https://checkodile.com/compartir.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Icono de Checkodile y el lema «Lo que cabe de verdad en tu día»">
+<meta property="og:image:alt" content="El cocodrilo de Checkodile comiéndose un check">
 <meta name="twitter:card" content="summary_large_image">
 
 <script type="application/ld+json">
@@ -39,73 +39,123 @@
 }
 </script>
 
-<link rel="preload" href="fuentes/roboto.woff2" as="font" type="font/woff2" crossorigin media="(prefers-color-scheme: light)">
-<link rel="preload" href="fuentes/sora.woff2" as="font" type="font/woff2" crossorigin media="(prefers-color-scheme: dark)">
+<link rel="preload" href="fuentes/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilos.css">
+<script src="cocodrilo.js" defer></script>
 </head>
 <body>
 
-<header class="cabecera contenedor">
-  <a class="marca" href="./" aria-label="Checkodile, inicio">
-    <img src="icono.svg" width="36" height="36" alt="">
-    <span>Checkodile</span>
-  </a>
-  <nav class="menu" aria-label="Secciones">
-    <a href="#como">Cómo funciona</a>
-    <a href="#probar">Probarla antes</a>
-    <a href="privacidad.html">Privacidad</a>
-  </nav>
-</header>
+<div class="portada">
+  <header class="cabecera contenedor">
+    <a class="marca" href="./" aria-label="Checkodile, inicio">
+      <img src="icono.svg" width="36" height="36" alt="">
+      <span>Checkodile</span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#como">Cómo se alimenta</a>
+      <a href="#probar">Probarla antes</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+  </header>
+
+  <section class="escena contenedor">
+    <div class="portada-texto">
+      <h1>Hay un cocodrilo que se come tu tiempo. Dale checks.</h1>
+      <p class="entradilla">Cada vez que cumples lo que te habías propuesto, check. Y cada check es un bocado: mientras come tareas, no se come tu día.</p>
+      <p class="proximamente">Muy pronto para Android</p>
+    </div>
+
+    <svg class="cocodrilo" viewBox="13 8 82 87" role="img" aria-label="Un cocodrilo enroscado como un reloj, listo para comerse tus checks">
+        <path d="M83.5,55.5L89.4,59.1L83.0,61.6ZM81.5,66.6L85.6,72.1L78.7,72.1ZM75.6,76.1L77.3,82.8L70.9,80.2ZM66.5,82.7L65.6,89.6L60.6,84.7ZM55.5,85.5L52.1,91.5L49.4,85.1ZM44.4,83.9L39.0,88.2L38.8,81.3ZM34.6,78.3L28.0,80.2L30.4,73.8ZM27.7,69.4L20.9,68.7L25.5,63.6ZM24.6,58.6L18.5,55.4L24.7,52.4ZM25.8,47.4L21.3,42.1L28.2,41.7ZM31.1,37.4L28.9,30.9L35.4,33.1Z" fill="#5FB56A" stroke="#5FB56A" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M34,41 Q56,44 73,37 Q78,38.5 76,41 Q74.500,42.5 57,44.8 Q45,46.500 34,45Z" fill="#5FB56A"/>
+        <path d="M74.5,40.0A26,26 0 1 1 39.1,34.7" fill="none" stroke="#8BD48F" stroke-width="9" stroke-linecap="round"/>
+        <path d="M73,56h-3.5M54,75v-3.5M35,56h3.5" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="2.6" stroke-linecap="round"/>
+        <path class="visto" d="M44.4,58.8L51.6,66L65.2,48.4" fill="none" stroke="#FFFFFF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <g class="cabeza">
+          <path d="M34,41 Q31,27 41,24 Q44,17 51,20 Q54,22 54,25 L78,24 Q84,25 84,30 Q84,34 79,35 L55,38 Q46,40 42,42Z" fill="#8BD48F"/>
+          <path d="M58,37l2.6,5.4l3,-6zM67,36.2l2.6,5.4l3,-6z" fill="#FFFFFF"/>
+          <g class="ojo"><circle cx="47" cy="25.5" r="3.7" fill="#FFFFFF"/><circle cx="47.7" cy="25.5" r="1.7" fill="#2C1B7A"/></g>
+          <path class="ojo-feliz" d="M43.6,26.6q3.4,-4.6 6.8,0" fill="none" stroke="#2C1B7A" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="79" cy="28.5" r="1.3" fill="#2C1B7A"/>
+        </g>
+      </svg>
+
+    <!-- Lista de ejemplo: al marcar una tarea, el check vuela a la boca (cocodrilo.js) -->
+    <div class="lista">
+      <h2>Para hoy</h2>
+      <ul>
+        <li><label><input type="checkbox"><span class="circulo"></span><span class="nombre">Llamar al dentista</span><span class="dura">10 min</span></label></li>
+        <li><label><input type="checkbox"><span class="circulo"></span><span class="nombre">Preparar la reunión</span><span class="dura">45 min</span></label></li>
+        <li><label><input type="checkbox"><span class="circulo"></span><span class="nombre">Hacer la compra</span><span class="dura">40 min</span></label></li>
+        <li><label><input type="checkbox"><span class="circulo"></span><span class="nombre">Estudiar inglés</span><span class="dura">30 min</span></label></li>
+      </ul>
+      <p class="hasta-aqui">Hasta aquí te da tiempo</p>
+      <p class="otro-dia"><span class="nombre">Ordenar el trastero</span><span class="dura">2 h</span></p>
+      <p class="estado" role="status">Marca una tarea y dale de comer.</p>
+    </div>
+  </section>
+</div>
 
 <main>
-  <section class="portada contenedor">
-    <div class="portada-texto">
-      <p class="etiqueta">App de tareas para Android</p>
-      <h1>Lo que <span class="acento">cabe</span> de verdad en tu día</h1>
-      <p class="entradilla">Checkodile aprende cuánto tardas y te dice qué te da tiempo a hacer hoy. Lo demás espera en su sitio.</p>
-      <p class="proximamente">Muy pronto para Android</p>
-      <p class="nota">Android 8 o superior · En español, inglés, francés, alemán, italiano y portugués</p>
-    </div>
-
-    <img class="mascota" src="icono.svg" width="380" height="380" alt="El cocodrilo de Checkodile, enroscado como la esfera de un reloj">
-  </section>
-
-  <section id="como" class="contenedor seccion">
-    <h2>Cómo funciona</h2>
-    <div class="rejilla">
-      <article class="tarjeta">
-        <div class="numero c1">1</div>
-        <h3>Tu tiempo real</h3>
-        <p>Cuenta tus citas, tus bloques de trabajo y lo que sueles tardar. «Para hoy» solo tiene lo que cabe.</p>
-      </article>
-      <article class="tarjeta">
-        <div class="numero c2">2</div>
-        <h3>Un orden que aprende</h3>
-        <p>Propone en qué orden hacer las cosas y aprende de cada cambio. Todo se calcula en tu móvil.</p>
-      </article>
-      <article class="tarjeta">
-        <div class="numero c3">3</div>
-        <h3>Objetivos a largo plazo</h3>
-        <p>Apunta las horas que le dedicas a lo importante y mira cómo vas cada semana.</p>
-      </article>
-    </div>
-  </section>
-
   <section class="contenedor seccion">
-    <div class="tarjeta tarjeta-c3">
-      <h2>Tus datos son tuyos</h2>
-      <p>Sin cuentas ni servidores de Checkodile. Las tareas viven en tu móvil y las copias de seguridad van a tu propia cuenta de Google. <a href="privacidad.html">Cómo se tratan tus datos</a>.</p>
+    <h2>El cocodrilo siempre come. Tú eliges qué.</h2>
+    <div class="platos">
+      <div class="plato">
+        <h3>Tu tiempo</h3>
+        <p>La tarea de veinte minutos que eran cincuenta. La lista de quince cosas para una tarde. El rato que se va decidiendo por dónde empezar.</p>
+      </div>
+      <div class="plato plato-checks">
+        <h3>Tus checks</h3>
+        <p>La llamada que por fin has hecho. La compra. Media hora de inglés. Lo que te habías propuesto para hoy, hecho y marcado.</p>
+      </div>
     </div>
   </section>
 
-  <section id="probar" class="contenedor seccion seccion-ultima">
-    <div class="aviso aviso-c1">
-      <div>
-        <h2>Pruébala en Google Play antes que nadie</h2>
-        <p>Antes de llegar a Google Play hay una prueba cerrada de 14 días. Solo necesitas un móvil Android y una cuenta de Google. Quien complete los 14 días tendrá el Pro gratis para siempre.</p>
-        <p>Escribe a <strong>info@checkodile.com</strong> y te aviso cuando empiece.</p>
-      </div>
-      <a class="boton boton-principal" href="mailto:info@checkodile.com?subject=Quiero%20probar%20Checkodile">Quiero probarla</a>
+  <section id="como" class="franja">
+    <div class="contenedor">
+      <h2>Cómo se alimenta</h2>
+      <ol class="pasos">
+        <li>
+          <h3>Apunta lo que tienes que hacer</h3>
+          <p>Todo lo que te ronda la cabeza, sin pensar todavía en cuándo.</p>
+        </li>
+        <li>
+          <h3>Checkodile pone el menú del día</h3>
+          <p>Mira tus citas, tus horas de trabajo y lo que sueles tardar, y deja en «Para hoy» lo que cabe. Lo demás espera en su sitio.</p>
+        </li>
+        <li>
+          <h3>Haz una y márcala</h3>
+          <p>Check. Cuando terminas «Para hoy», el cocodrilo está lleno y el resto del día es tuyo.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contenedor seccion detalles">
+    <div>
+      <h3>Aprende cuánto tardas</h3>
+      <p>Compara lo previsto con lo real y afina con cada tarea que haces.</p>
+    </div>
+    <div>
+      <h3>Aprende tu orden</h3>
+      <p>Te propone por dónde empezar y toma nota cuando lo cambias.</p>
+    </div>
+    <div>
+      <h3>Guarda sitio a lo importante</h3>
+      <p>Ponte objetivos, apunta las horas que les dedicas y mira cómo vas cada semana.</p>
+    </div>
+    <div>
+      <h3>Tus datos no están en el menú</h3>
+      <p>Sin cuentas ni servidores propios. Todo vive en tu móvil y las copias van a tu propia cuenta de Google. <a href="privacidad.html">Cómo se tratan</a>.</p>
+    </div>
+  </section>
+
+  <section id="probar" class="probar">
+    <div class="contenedor">
+      <h2>Dale el primer bocado</h2>
+      <p>Antes de llegar a Google Play hay una prueba cerrada de 14 días. Solo necesitas un móvil con Android 8 o superior y una cuenta de Google. Quien complete los 14 días tendrá el Pro gratis para siempre.</p>
+      <p>Escribe a <strong>info@checkodile.com</strong> y te aviso cuando empiece.</p>
+      <a class="boton" href="mailto:info@checkodile.com?subject=Quiero%20probar%20Checkodile">Quiero probarla</a>
     </div>
   </section>
 </main>

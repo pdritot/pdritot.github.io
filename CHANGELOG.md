@@ -1,5 +1,11 @@
 # Cambios de la web
 
+## 25/12/2026 — El cocodrilo que come checks
+
+- Portada nueva con el concepto de Pedro: el cocodrilo se come tu tiempo, y cada tarea cumplida es un check que lo alimenta. La lista de ejemplo se puede marcar: el check vuela a la boca y, con todas hechas, «Cocodrilo lleno», como en la app.
+- Textos reescritos, colores del icono en toda la página y Sora en los títulos. Fuera el tema «Neón» y la letra JetBrains Mono.
+- `compartir.png` con el dibujo y la frase nuevos.
+
 ## 25/12/2026 — Checkodile en checkodile.com
 
 - Nombre, icono, dirección e imagen para compartir nuevos.

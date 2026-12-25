@@ -8,28 +8,26 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 
 | Archivo | Para qué |
 |---|---|
-| `index.html` | Página de inicio, de momento sin descarga. Estática y sin JavaScript. |
-| `estilos.css` | Estilos con los dos temas (ver abajo). |
+| `index.html` | Página de inicio, de momento sin descarga. |
+| `estilos.css` | Estilos, con tema claro y oscuro (ver abajo). |
+| `cocodrilo.js` | La lista de ejemplo de la portada: cada tarea marcada es un bocado. |
 | `privacidad.html`, `privacy.html` | Política de privacidad en español e inglés (Google Cloud y Google Play). Si cambia una, cambia la otra. |
-| `fuentes/` | Letras de la web (Roboto, Sora y JetBrains Mono, licencias libres), para no pedirlas a Google. |
+| `fuentes/` | Letras de la web (Roboto y Sora, licencias libres), para no pedirlas a Google. |
 | `icono.svg` | El cocodrilo de Checkodile (favicon, cabecera y portada). |
 | `icono-180.png`, `icono-512.png` | El icono en PNG: icono de acceso directo en el móvil y datos estructurados. |
 | `compartir.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
 | `dritodo/version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
 | `herramientas/` | HTML de origen de las imágenes generadas y cómo regenerarlas (`herramientas/LEEME.md`). |
 
+## Concepto
+
+El de la app (decisión 0059 de su repositorio): **el cocodrilo siempre come, o tu tiempo o tus tareas**. Siempre en
+positivo: ni pasa hambre ni reprocha nada. La mascota que crece llega en la 0.11, así que la web aún no la cuenta.
+
 ## Tema claro y oscuro
 
-La página sigue el tema del navegador o del móvil (`prefers-color-scheme`), sin botón ni JavaScript:
-
-- **Claro**: el tema «Claro» de la app. Fondo `#F7F6FB`, morado `#5B3FD1`, contenedores `#E9E3FF`,
-  `#D9E8FF` y `#D5F2D7`, letra Roboto, botones en píldora.
-- **Oscuro**: el tema «Neón» de la app. Fondo `#07070A`, cian `#00F0FF`, lila `#C77DFF`, lima `#B6FF3B`
-  con brillo, letra Sora y JetBrains Mono para la etiqueta de arriba, botones de esquina corta.
-
-Todos los colores están en las variables de `:root` al principio de `estilos.css`; el bloque
-`@media (prefers-color-scheme: dark)` las cambia. Para retocar un color de un tema basta con cambiar su
-variable. El HTML no lleva colores.
+La página sigue el tema del navegador (`prefers-color-scheme`). La portada es morada en los dos. Los colores salen del
+icono y los que cambian están en las variables de `:root`, al principio de `estilos.css`.
 
 Para ver el otro tema sin cambiar el del móvil: en Chrome de escritorio, DevTools › menú ⋮ › More tools ›
 Rendering › «Emulate CSS media feature prefers-color-scheme».
@@ -54,6 +52,6 @@ Ahora dice 0.9.0 (la última cerrada), así que no avisa a nadie.
 ## SEO y compartir
 
 `index.html` lleva título y descripción, enlace canónico, etiquetas Open Graph y Twitter con
-`compartir.png`, y datos estructurados `SoftwareApplication` (gratis, Android 8 o superior).
+`compartir.png`, y datos estructurados `SoftwareApplication` (Android 8 o superior).
 
 Historial de cambios en `CHANGELOG.md`.
