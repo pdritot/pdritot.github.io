@@ -1,5 +1,9 @@
 # Cambios de la web
 
+## 25/12/2026 — Versión 0.10.1
+
+- `version.txt` anuncia la 0.10.1.
+
 ## 25/12/2026 — Beta 0.10.0
 
 - Buscadores: título y descripción que dicen qué es la app, `sitemap.xml`, `robots.txt`, datos estructurados del sitio y sección «Preguntas rápidas».
