@@ -94,18 +94,17 @@ h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
 .disponible + .botones { margin-top: 14px; }
 .nota { margin-top: 14px; max-width: 34em; font-size: 15px; }
 
-/* El cocodrilo del icono, con la cabeza suelta para que abra y cierre la boca */
+/* El cocodrilo del icono, igual que el logo; la cabeza va suelta para que abra la boca solo al comer */
 .cocodrilo { grid-area: cocodrilo; width: 100%; max-width: 540px; justify-self: center; overflow: visible; }
-.cabeza { transform-origin: 38px 38px; transform: rotate(-9deg); transition: transform .18s ease-out; }
-.abre .cabeza { transform: rotate(-24deg); }
-.lleno .cabeza { transform: none; }
+.cabeza { transform-origin: 38px 38px; transition: transform .18s ease-out; }
+.abre .cabeza { transform: rotate(-20deg); }
 .muerde .cabeza { animation: morder .5s ease-in-out; }
 .muerde .visto { animation: crecer .5s ease-out; }
 .visto { transform-origin: 54px 57px; }
 .ojo-feliz, .lleno .ojo { display: none; }
 .lleno .ojo-feliz { display: inline; }
 @keyframes morder {
-  0% { transform: rotate(-24deg); }
+  0% { transform: rotate(-20deg); }
   25%, 75% { transform: rotate(0); }
   50% { transform: rotate(-12deg); }
 }
