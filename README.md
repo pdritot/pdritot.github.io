@@ -34,8 +34,8 @@ Rendering › «Emulate CSS media feature prefers-color-scheme».
 
 ## Botones de descarga y propina
 
-La portada dice «Muy pronto» hasta que funcionen. Están hechos: se recuperan deshaciendo el commit «Portada sin descarga ni
-propina de momento». Enlaces previstos:
+La portada avisa de que la descarga está al caer. Los botones están hechos en la rama `descarga`, que se fusiona cuando los
+dos enlaces funcionen:
 
 - **Descarga**: `https://github.com/checkodile/descargas/releases/latest/download/checkodile.apk`. En cada versión, el archivo se llama siempre `checkodile.apk`.
 - **Propina**: `https://ko-fi.com/checkodile`.
