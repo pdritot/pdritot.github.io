@@ -32,13 +32,11 @@ icono y los que cambian están en las variables de `:root`, al principio de `est
 Para ver el otro tema sin cambiar el del móvil: en Chrome de escritorio, DevTools › menú ⋮ › More tools ›
 Rendering › «Emulate CSS media feature prefers-color-scheme».
 
-## Botones de descarga y propina
+## El 12 de enero
 
-La portada avisa de que la descarga está al caer. Los botones están hechos en la rama `descarga`, que se fusiona cuando los
-dos enlaces funcionen:
-
-- **Descarga**: `https://github.com/checkodile/descargas/releases/latest/download/checkodile.apk`. En cada versión, el archivo se llama siempre `checkodile.apk`.
-- **Propina**: `https://ko-fi.com/checkodile`.
+La portada anuncia la descarga para ese día. La versión con los botones está hecha en la rama `descarga`, que se fusiona
+cuando funcione el enlace `https://github.com/checkodile/descargas/releases/latest/download/checkodile.apk`. En cada versión,
+el archivo se llama siempre `checkodile.apk`. La propina ya está activa: `https://ko-fi.com/checkodile`.
 
 ## Aviso de versión nueva
 

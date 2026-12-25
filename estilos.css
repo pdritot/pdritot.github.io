@@ -89,8 +89,8 @@ p { margin: 0; }
 .portada-texto { grid-area: texto; }
 h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
 .entradilla { margin-top: 20px; font-size: 20px; max-width: 34em; }
-.proximamente { margin-top: 20px; font-family: var(--letra-titulos); font-size: 22px; font-weight: 700; color: var(--verde); }
-.nota { margin-top: 6px; font-size: 15px; }
+.disponible { margin-top: 24px; font-family: var(--letra-titulos); font-size: 22px; font-weight: 700; color: var(--verde); }
+.nota { margin-top: 6px; max-width: 34em; font-size: 15px; }
 
 /* El cocodrilo del icono, con la cabeza suelta para que abra y cierre la boca */
 .cocodrilo { grid-area: cocodrilo; width: 100%; max-width: 540px; justify-self: center; overflow: visible; }
@@ -148,11 +148,12 @@ h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
 
 .detalles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 56px; }
 
-/* ---------- Testers ---------- */
-.testers { padding: 80px 0; }
+/* ---------- Testers y donación ---------- */
+.testers, .cafe { padding: 80px 0; }
 .testers { background: var(--verde); color: #1B1050; }
-.testers h2 { color: inherit; max-width: 20em; }
-.testers p { margin-top: 16px; max-width: 40em; font-size: 18px; }
+.cafe { background: var(--morado); color: #FFFFFF; }
+.testers h2, .cafe h2 { color: inherit; max-width: 20em; }
+.testers p, .cafe p { margin-top: 16px; max-width: 40em; font-size: 18px; }
 
 /* ---------- Botones ---------- */
 .botones { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
@@ -161,6 +162,10 @@ h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
   background: #2C1B7A; color: #FFFFFF; font-weight: 700; text-decoration: none;
 }
 .boton:hover { background: #1B1050; border-color: #1B1050; color: #FFFFFF; }
+.boton-verde { background: var(--verde); border-color: var(--verde); color: #1B1050; }
+.boton-verde:hover { background: #FFFFFF; border-color: #FFFFFF; color: #1B1050; }
+.boton-borde { background: transparent; border-color: #FFFFFF; }
+.boton-borde:hover { background: #FFFFFF; border-color: #FFFFFF; color: #1B1050; }
 
 /* ---------- Pie ---------- */
 .pie {
@@ -184,7 +189,7 @@ h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
   .cocodrilo { max-width: 300px; }
   .lista { justify-self: center; }
   .seccion { padding-top: 60px; padding-bottom: 60px; }
-  .franja, .testers { padding: 60px 0; }
+  .franja, .testers, .cafe { padding: 60px 0; }
   .platos, .pasos, .detalles { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .plato { padding: 26px; }
   .entradilla { font-size: 18px; }
