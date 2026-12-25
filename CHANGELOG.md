@@ -2,6 +2,7 @@
 
 ## 25/12/2026 — El cocodrilo que come checks
 
+- El cocodrilo de la portada y el de la imagen para compartir son idénticos al logo; solo abre la boca al comerse un check.
 - Portada nueva con el concepto de Pedro: el cocodrilo se come tu tiempo, y cada tarea cumplida es un check que lo alimenta. La lista de ejemplo se puede marcar: el check vuela a la boca y, con todas hechas, «Cocodrilo lleno», como en la app.
 - Llamada a testers para Google Play. Propina en Ko-fi y aviso de que la descarga sale el 12 de enero. Fuera «Hecha por Pedro».
 - `dritodo/version.txt` pasa a `version.txt`, en checkodile.com. La app tiene que leerlo ahí.
