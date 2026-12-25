@@ -1,9 +1,13 @@
 # Cambios de la web
 
+## Beta
+
+- Botón para descargar la beta, pasos para instalarla y aviso de que puede fallar algo. La 1.0 se anuncia para el 12 de enero.
+
 ## 25/12/2026 — El cocodrilo que come checks
 
 - Portada nueva con el concepto de Pedro: el cocodrilo se come tu tiempo, y cada tarea cumplida es un check que lo alimenta. La lista de ejemplo se puede marcar: el check vuela a la boca y, con todas hechas, «Cocodrilo lleno», como en la app.
-- Descarga y donación en primer plano, pasos para instalar y llamada a testers para Google Play. Fuera «Hecha por Pedro».
+- Llamada a testers para Google Play. Propina en Ko-fi y aviso de que la descarga sale el 12 de enero. Fuera «Hecha por Pedro».
 - `dritodo/version.txt` pasa a `version.txt`, en checkodile.com. La app tiene que leerlo ahí.
 - Privacidad: responsable del tratamiento al final, y las dos páginas fuera de los buscadores (`noindex`).
 - Textos reescritos, colores del icono en toda la página y Sora en los títulos. Fuera el tema «Neón» y la letra JetBrains Mono.
