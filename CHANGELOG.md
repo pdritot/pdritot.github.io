@@ -3,6 +3,7 @@
 ## 25/12/2026 — Versión 0.10.1
 
 - `version.txt` anuncia la 0.10.1.
+- Ayuda «¿No te deja instalarla?» con los avisos de Android al instalar fuera de Google Play, enlazada bajo el botón de descarga.
 
 ## 25/12/2026 — Beta 0.10.0
 

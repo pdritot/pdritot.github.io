@@ -93,6 +93,7 @@ h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
 .beta { display: inline-block; margin-left: 8px; padding: 2px 12px; border-radius: 999px; background: var(--verde); color: #1B1050; font-size: 15px; vertical-align: 3px; }
 .disponible + .botones { margin-top: 14px; }
 .nota { margin-top: 14px; max-width: 34em; font-size: 15px; }
+.nota a { color: #FFFFFF; font-weight: 700; }
 
 /* El cocodrilo del icono, igual que el logo; la cabeza va suelta para que abra la boca solo al comer */
 .cocodrilo { grid-area: cocodrilo; width: 100%; max-width: 540px; justify-self: center; overflow: visible; }
@@ -146,6 +147,13 @@ h1 { margin: 0; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.08; }
 .pasos li { counter-increment: paso; }
 .pasos li::before { content: counter(paso); display: block; font: 800 56px/1 var(--letra-titulos); color: var(--enlace); margin-bottom: 14px; }
 .pasos p, .detalles p { color: var(--texto-suave); }
+
+/* Ayuda para instalar fuera de Google Play */
+.ayuda { margin-top: 44px; max-width: 820px; padding: 30px 34px; border-radius: 24px; background: var(--fondo); }
+.ayuda p { margin-top: 10px; }
+.ayuda dl { margin: 22px 0; }
+.ayuda dt { font-weight: 700; }
+.ayuda dd { margin: 4px 0 18px; color: var(--texto-suave); }
 
 .detalles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 56px; }
 h2 + .detalles { margin-top: 36px; }
