@@ -1,5 +1,9 @@
 # Cambios de la web
 
+## 28/12/2026 — Privacidad completa
+
+- Privacidad, en español e inglés: qué pasa con los correos que llegan (para qué, base legal, plazo y por dónde pasan) y lista de derechos. Corregido que solo las citas importadas restan tiempo.
+
 ## 25/12/2026 — Versión 0.10.1
 
 - `version.txt` anuncia la 0.10.1.
