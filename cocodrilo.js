@@ -4,7 +4,9 @@
  */
 {
   const croc = document.querySelector('.cocodrilo');
+  // Las frases están en el HTML, en el idioma de cada página
   const estado = document.querySelector('.estado');
+  const vacio = estado.textContent;
   const casillas = [...document.querySelectorAll('.lista input')];
   const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -12,9 +14,9 @@
     const hechas = casillas.filter((c) => c.checked).length;
     const lleno = hechas === casillas.length;
     croc.classList.toggle('lleno', lleno);
-    if (lleno) estado.textContent = 'Cocodrilo lleno. El resto del día es tuyo.';
-    else if (hechas === 0) estado.textContent = 'Marca una tarea y dale de comer.';
-    else estado.textContent = hechas === 1 ? 'Ñam. Un bocado.' : `Ñam. ${hechas} bocados.`;
+    if (lleno) estado.textContent = estado.dataset.lleno;
+    else if (hechas === 0) estado.textContent = vacio;
+    else estado.textContent = hechas === 1 ? estado.dataset.unBocado : estado.dataset.bocados.replace('#', hechas);
   };
 
   /** Punto de la boca en la pantalla: (70, 40) en las coordenadas del dibujo. */

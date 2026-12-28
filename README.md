@@ -8,15 +8,15 @@ la app está en el repositorio privado `pdritot/DriToDo`.
 
 | Archivo | Para qué |
 |---|---|
-| `index.html` | Página de inicio, con la descarga de la beta. |
+| `index.html`, `en/index.html` | Página de inicio en español e inglés, con la descarga de la beta. Si cambia una, cambia la otra. |
 | `estilos.css` | Estilos, con tema claro y oscuro (ver abajo). |
 | `cocodrilo.js` | La lista de ejemplo de la portada: cada tarea marcada es un bocado. |
 | `privacidad.html`, `privacy.html` | Política de privacidad en español e inglés (Google Cloud y Google Play). Si cambia una, cambia la otra. |
 | `fuentes/` | Letras de la web (Roboto y Sora, licencias libres), para no pedirlas a Google. |
 | `icono.svg` | El cocodrilo de Checkodile (favicon, cabecera y portada). |
 | `icono-180.png`, `icono-512.png` | El icono en PNG: icono de acceso directo en el móvil y datos estructurados. |
-| `compartir.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
-| `robots.txt`, `sitemap.xml` | Para los buscadores. El mapa solo lleva la portada: las páginas de privacidad van con `noindex`. |
+| `compartir.png`, `compartir-en.png` | Imagen de 1200 × 630 que sale al compartir el enlace (WhatsApp, Telegram, redes). |
+| `robots.txt`, `sitemap.xml` | Para los buscadores. El mapa solo lleva las dos portadas: las páginas de privacidad van con `noindex`. |
 | `version.txt` | Versión publicada: la app lo mira una vez al día para avisar de versiones nuevas. |
 | `herramientas/` | HTML de origen de las imágenes generadas y cómo regenerarlas (`herramientas/LEEME.md`). |
 

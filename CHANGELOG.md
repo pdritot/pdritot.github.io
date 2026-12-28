@@ -1,5 +1,9 @@
 # Cambios de la web
 
+## 28/12/2026 — Web en inglés
+
+- Página de inicio en inglés en `checkodile.com/en/`, con su imagen para compartir y enlace entre los dos idiomas.
+
 ## 28/12/2026 — Privacidad completa
 
 - Privacidad, en español e inglés: qué pasa con los correos que llegan (para qué, base legal, plazo y por dónde pasan) y lista de derechos. Corregido que solo las citas importadas restan tiempo.
