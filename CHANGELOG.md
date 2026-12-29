@@ -1,5 +1,9 @@
 # Cambios de la web
 
+## 29/12/2026 — Versión 0.10.2
+
+- `version.txt` anuncia la 0.10.2.
+
 ## 28/12/2026 — Web en inglés
 
 - Página de inicio en inglés en `checkodile.com/en/`, con su imagen para compartir y enlace entre los dos idiomas.
